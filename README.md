@@ -1,6 +1,15 @@
-# 三國志Ⅲ 中国歴代編 v1.00
+# 三國志Ⅲ 中国歴代編 v1.01
 
-**[配布用ZIPをダウンロード](https://github.com/arcticiris246-cyber/sangokushi3-china-history/releases/download/v1.00/Sangokushi3_ChinaHistory_v1.00.zip)**　スーパーファミコン日本版用の非公式差分パッチです。ROM本体は含まれません。
+スーパーファミコン日本版『三國志Ⅲ』用の非公式差分パッチです。ROM本体は含まれません。
+
+## ダウンロード
+
+お手元のROMに合わせて、どちらか一方を選んでください。
+
+- **[初めての方はこちら（原作からv1.01へ）](https://github.com/arcticiris246-cyber/sangokushi3-china-history/releases/download/v1.01/Sangokushi3_ChinaHistory_v1.01.zip)**　未改造の日本版『三國志Ⅲ』用です。
+- **[v1.00をお持ちの方はこちら（v1.00からv1.01へ）](https://github.com/arcticiris246-cyber/sangokushi3-china-history/releases/download/v1.01/Sangokushi3_ChinaHistory_v1.00_to_v1.01.zip)**　公開版の中国歴代編 v1.00 用です。妖術試作版には適用できません。
+
+ZIPを展開し、同梱の「パッチを適用.html」を開きます。対象のROMと同梱のBPSを選択し、適用後のROMを別名で保存してください。元のROMやセーブデータは保管しておいてください。
 
 ## 原作からの変更点
 
